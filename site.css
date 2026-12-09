@@ -58,6 +58,29 @@ body {
   font-weight: 600;
   text-shadow: 0 1px 6px rgba(16, 60, 120, 0.35);
 }
+/* The way to the game: its App Store page, the one button that stands out on the sky. */
+.hero .store {
+  display: inline-block;
+  margin-top: 22px;
+  background: #fff;
+  color: var(--ink);
+  text-decoration: none;
+  border-radius: 999px;
+  padding: 12px 28px;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.4;
+  box-shadow: 0 4px 0 rgba(16, 60, 120, 0.35), 0 8px 22px rgba(16, 60, 120, 0.25);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.hero .store:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 0 rgba(16, 60, 120, 0.35), 0 10px 26px rgba(16, 60, 120, 0.3);
+}
+.hero .store:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 rgba(16, 60, 120, 0.35), 0 4px 12px rgba(16, 60, 120, 0.25);
+}
 .hero .lang {
   margin-top: 24px;
   display: flex;

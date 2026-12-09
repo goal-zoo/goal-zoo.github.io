@@ -59,3 +59,9 @@ iletişim adresi, politikanın tarihi), `site/site.css`. Değişiklikten sonra o
   sitenin simgeleri de aynı logodan). Logo değişirse oyun reposunda `node scripts/site.mjs`
   logoyu ve bütün sayfaları, `node scripts/brand.mjs --site=../goal-zoo.github.io` simgeleri
   günceller.
+- Paylaşılan bağlantının görseli `share.jpg`'dir (1200 × 630, yazısız: oyunun stadyumu + logo).
+  Oyun reposunda `node scripts/brand.mjs --share` (dev sunucusu açıkken) `site/share.jpg`'yi
+  yeniden çizer, `node scripts/site.mjs` buraya kopyalar. Kartın başlığı ve açıklaması o dilin
+  mağaza adı ve promosyon metnidir (oyun reposunda `store/`); mağaza metni değişince
+  `node scripts/site.mjs` sayfaları da günceller. WhatsApp eski önizlemeyi bir süre önbellekte
+  tutar; yeni görseli denemek için bağlantının sonuna `?v=2` gibi bir ek koy.

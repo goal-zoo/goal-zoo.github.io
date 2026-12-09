@@ -15,7 +15,7 @@ or `zh-hant`. Every page links to the same page in every other language.
 
 The privacy policy is the App Store / Google Play privacy URL and the link in the
 game's parents area, behind the parental gate; the support pages are the store's
-support URL.
+support URL. Under the logo, every page has a button to the game's App Store page.
 
 **The pages are not edited here.** They are written by the game's repository
 (`node scripts/site.mjs` there, from its `site/` folder: one set of texts per
@@ -26,6 +26,9 @@ this repository only receives the finished files:
 - `site.css` — one stylesheet for every page
 - `logo.png` — the game's logo, shown at the top of every page
 - `favicon.png`, `apple-touch-icon.png` — the same logo on the game's sky blue (the app icon)
+- `share.jpg` — the picture a shared link to any page shows (1200 × 630: the logo over the
+  game's stadium, no words, so one picture serves every language); each page names it in its
+  `og:` tags, with the game's store name and pitch in the page's language
 - `.nojekyll` — serve files as they are
 
 Static HTML and one stylesheet: no scripts, no web fonts, no trackers. This
