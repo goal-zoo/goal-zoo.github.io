@@ -1,6 +1,6 @@
 # Yayına alma
 
-Bu klasör Goal Zoo'nun gizlilik politikası ve destek sayfalarıdır (oyunun 15 dilinin her
+Bu klasör Goal Zoo'nun gizlilik politikası ve destek sayfalarıdır (oyunun 16 dilinin her
 biri için ikişer sayfa). **Sayfalar burada elle düzenlenmez:** oyun reposundaki `site/`
 klasöründen `node scripts/site.mjs` ile yazılır; bu klasöre yalnızca bitmiş dosyalar gelir.
 GitHub Pages'te `goal-zoo` organizasyonundan yayınlanır (`main` dalı, kök klasör); `main`'e
@@ -16,10 +16,10 @@ kişisel bilgi ya da başka uygulamaların adı yazılmaz.
 | --- | --- | --- |
 | English | https://goal-zoo.github.io/ | https://goal-zoo.github.io/support/ |
 | Türkçe | https://goal-zoo.github.io/gizlilik-politikasi/ | https://goal-zoo.github.io/destek/ |
-| diğer 13 dil | `https://goal-zoo.github.io/<dil>/` | `https://goal-zoo.github.io/<dil>/support/` |
+| diğer 14 dil | `https://goal-zoo.github.io/<dil>/` | `https://goal-zoo.github.io/<dil>/support/` |
 
-`<dil>`: `es`, `pt`, `de`, `fr`, `it`, `id`, `ru`, `ar`, `hi`, `ja`, `ko`, `zh-hans`,
-`zh-hant`. Her sayfanın başındaki 🌐 menüsü aynı sayfanın öbür dillerine götürür.
+`<dil>`: `es`, `pt`, `de`, `fr`, `it`, `cs`, `id`, `ru`, `uk`, `ar`, `hi`, `ja`, `ko`,
+`zh-hant`. (`zh-hans/` 1.0.0'ı kuranlar için yerinde kalır, artık üretilmez.) Her sayfanın başındaki 🌐 menüsü aynı sayfanın öbür dillerine götürür.
 
 ## Her push'tan önce
 
